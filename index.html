@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>红果短剧 iOS 安装 · build 7</title>
+<title>红果短剧 iOS 安装 · build 8</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 16px/1.6 -apple-system, "PingFang SC", sans-serif;
@@ -27,7 +27,7 @@
 <body>
 <main>
   <h1>红果短剧 · iOS</h1>
-  <div class="sub">版本 1.0.0 (build 7) · 2026-12-07 · 修复「登录后仍只有 5 集 / 点继续播放没反应」</div>
+  <div class="sub">版本 1.0.0 (build 8) · 2026-12-07 · 修复「推荐流海报留白 / 收藏首屏 / 继续播放」</div>
 
   <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml">安装到这台设备</a>
   <div class="meta">必须在 Safari 中打开本页</div>
@@ -39,6 +39,7 @@
         <code>设置 → 通用 → VPN与设备管理 → 开发者 App</code>，点你的 Apple ID 并选「信任」。</li>
     <li>装好后先打开一次，进「追剧」点任意「继续观看」，确认画面会动、有声音。</li>
     <li>再进任意剧集详情页，确认选集条能一直翻到最后一集（不再只有 5 集）。</li>
+    <li>回「推荐」点任意剧，封面出现后下方应是模糊封面延伸，不再是纯黑块。</li>
   </ol>
 
   <div class="warn">
@@ -47,10 +48,11 @@
   </div>
 
   <div class="note">
-    build 7 修复：<br>
-    · 分集目录被上游风控时自动更换设备身份（最多 3 次），不再退回试看 5 集；<br>
-    · 登录会话失效时自动匿名复查，不修改登录状态；<br>
-    · 残缺目录不再写入全量缓存，避免「永远 5 集」被固化。
+    build 8 修复：<br>
+    · 推荐流海报阶段把模糊封面提到舞台之上，封面下方的留白变成有内容的底色（起播后自动还原，不挡画面）；<br>
+    · 「我的 · 收藏」首屏改用本机 + 落盘快照，不再等逐部官网 SSR，封面能立刻出来；<br>
+    · 片尾附近点「继续播放」一律从头播，不再停在最后一帧；通知卡片按钮在冷启动也能响应；<br>
+    · 追剧页与关注频道改用轻量目录，进入更快。
   </div>
 </main>
 </body>
