@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>红果短剧 iOS 安装 · build 8</title>
+<title>红果短剧 iOS 安装 · build 11</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 16px/1.6 -apple-system, "PingFang SC", sans-serif;
@@ -27,9 +27,10 @@
 <body>
 <main>
   <h1>红果短剧 · iOS</h1>
-  <div class="sub">版本 1.0.0 (build 8) · 2026-12-07 · 修复「推荐流海报留白 / 收藏首屏 / 继续播放」</div>
+  <div class="sub">版本 1.0.0 (build 11) · 2026-12-13 · 续播进度校准与选集优化</div>
 
-  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml">安装到这台设备</a>
+  <p>仅限本次签名已登记的设备。其他 iPhone 和 iPad 无法通过此页面安装。已有用户请直接覆盖安装，保留本地记录。</p>
+  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D11">安装到这台设备</a>
   <div class="meta">必须在 Safari 中打开本页</div>
 
   <ol>
@@ -43,16 +44,16 @@
   </ol>
 
   <div class="warn">
-    这是免费个人签名，有效期到 2026-12-09 01:38（CST）。到期后 App 会打不开，需要重新签名安装。
+    这是免费个人签名，有效期到 2026-12-17 08:50（北京时间）。到期后 App 会打不开，需要重新签名安装。
     仅支持已登记的两台设备（iPad Pro 11、iPhone 17 Pro）。
   </div>
 
   <div class="note">
-    build 8 修复：<br>
-    · 推荐流海报阶段把模糊封面提到舞台之上，封面下方的留白变成有内容的底色（起播后自动还原，不挡画面）；<br>
-    · 「我的 · 收藏」首屏改用本机 + 落盘快照，不再等逐部官网 SSR，封面能立刻出来；<br>
-    · 片尾附近点「继续播放」一律从头播，不再停在最后一帧；通知卡片按钮在冷启动也能响应；<br>
-    · 追剧页与关注频道改用轻量目录，进入更快。
+    本次更新<br>
+    · 剧场、追剧和详情页统一续播集号。<br>
+    · 首页增加搜索，追剧页可查看单集播放进度。<br>
+    · 切集时标题保持稳定，底部选集突出当前集。<br>
+    · iPad 剧场支持并排显示多条续播记录。
   </div>
 </main>
 </body>
