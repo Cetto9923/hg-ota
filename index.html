@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>红果短剧 iOS 安装 · build 11</title>
+<title>红果短剧 iOS 安装 · build 18</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 16px/1.6 -apple-system, "PingFang SC", sans-serif;
@@ -27,10 +27,10 @@
 <body>
 <main>
   <h1>红果短剧 · iOS</h1>
-  <div class="sub">版本 1.0.0 (build 11) · 2026-12-13 · 续播进度校准与选集优化</div>
+  <div class="sub">版本 1.0.0 (build 18) · 2026-12-16 · iPad 播放与连播修复</div>
 
   <p>仅限本次签名已登记的设备。其他 iPhone 和 iPad 无法通过此页面安装。已有用户请直接覆盖安装，保留本地记录。</p>
-  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D11">安装到这台设备</a>
+  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D18">安装到这台设备</a>
   <div class="meta">必须在 Safari 中打开本页</div>
 
   <ol>
@@ -38,9 +38,7 @@
     <li>回到主屏幕，等图标下载完成（约 10 秒）。</li>
     <li>首次打开若提示「未受信任的开发者」，去
         <code>设置 → 通用 → VPN与设备管理 → 开发者 App</code>，点你的 Apple ID 并选「信任」。</li>
-    <li>装好后先打开一次，进「追剧」点任意「继续观看」，确认画面会动、有声音。</li>
-    <li>再进任意剧集详情页，确认选集条能一直翻到最后一集（不再只有 5 集）。</li>
-    <li>回「推荐」点任意剧，封面出现后下方应是模糊封面延伸，不再是纯黑块。</li>
+    <li>打开红果，选择之前无法播放的分集即可继续观看。</li>
   </ol>
 
   <div class="warn">
@@ -50,10 +48,9 @@
 
   <div class="note">
     本次更新<br>
-    · 剧场、追剧和详情页统一续播集号。<br>
-    · 首页增加搜索，追剧页可查看单集播放进度。<br>
-    · 切集时标题保持稳定，底部选集突出当前集。<br>
-    · iPad 剧场支持并排显示多条续播记录。
+    · 修复后续剧集反复提示“官方未提供片源”的问题。<br>
+    · 修复部分剧集播完后停在最后一帧、无法自动切集的问题。<br>
+    · 减少播放加载和后台预取期间的界面卡顿。
   </div>
 </main>
 </body>
