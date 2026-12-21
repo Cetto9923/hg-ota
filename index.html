@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>红果短剧 iOS 安装 · build 20</title>
+<title>红果短剧 iOS 安装 · build 21</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 16px/1.6 -apple-system, "PingFang SC", sans-serif;
@@ -27,10 +27,10 @@
 <body>
 <main>
   <h1>红果短剧 · iOS</h1>
-  <div class="sub">版本 1.0.0 (build 20) · 2026-12-16 · 追更与点赞修复</div>
+  <div class="sub">版本 1.0.0 (build 21) · 2026-12-22 · iPad 布局、沉浸全屏与剪贴板修复</div>
 
   <p>仅限本次签名已登记的设备。其他 iPhone 和 iPad 无法通过此页面安装。已有用户请直接覆盖安装，保留本地记录。</p>
-  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D20">安装到这台设备</a>
+  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D21">安装到这台设备</a>
   <div class="meta">必须在 Safari 中打开本页</div>
 
   <ol>
@@ -47,10 +47,12 @@
   </div>
 
   <div class="note">
-    本次更新（build 20）<br>
-    · 修复登录后本机追更被云端空列表覆盖，详情页「追更」现在会保存到本机。<br>
-    · 「我的 → 追更」可正常查看已追剧集。<br>
-    · 保留 build 18 的播放修复：后续剧集片源、片尾自动切集与加载卡顿。
+    本次更新（build 21）<br>
+    · iPad 底栏高度收紧至更贴边（1194×834 下 81px → 58px），主内容区增加 23px 空间。<br>
+    · iPad 全屏隐藏顶部系统状态栏；暂停或呼出交互菜单时右上角显示时间与电量。<br>
+    · 播放页顶栏去掉整行黑框描边，改为通透无框文字/图标 + 轻渐变。<br>
+    · 禁掉移动端自动读取剪贴板，消除刚打开点击弹出粘贴权限框及误进小窗画中画的问题。<br>
+    · 包含旧 v1_ 分集标识找回与本地/在线清晰度合并。
   </div>
 </main>
 </body>
