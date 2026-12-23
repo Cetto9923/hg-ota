@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>红果短剧 iOS 安装 · build 22</title>
+<title>红果短剧 iOS 安装 · build 23</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 16px/1.6 -apple-system, "PingFang SC", sans-serif;
@@ -27,10 +27,10 @@
 <body>
 <main>
   <h1>红果短剧 · iOS</h1>
-  <div class="sub">版本 1.0.0 (build 22) · 2026-12-23 · 签名续期（代码同 build 21）</div>
+  <div class="sub">版本 1.0.0 (build 23) · 2026-12-23 · iPad/iPhone 交互与全屏修复</div>
 
   <p>仅限本次签名已登记的设备。其他 iPhone 和 iPad 无法通过此页面安装。已有用户请直接覆盖安装，保留本地记录。</p>
-  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D22">安装到这台设备</a>
+  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D23">安装到这台设备</a>
   <div class="meta">必须在 Safari 中打开本页</div>
 
   <ol>
@@ -38,7 +38,7 @@
     <li>回到主屏幕，等图标下载完成（约 10 秒）。</li>
     <li>首次打开若提示「未受信任的开发者」，去
         <code>设置 → 通用 → VPN与设备管理 → 开发者 App</code>，点你的 Apple ID 并选「信任」。</li>
-    <li>覆盖安装完成后直接打开红果继续使用，本地记录与登录状态保留。</li>
+    <li>打开红果，选择之前无法播放的分集即可继续观看。</li>
   </ol>
 
   <div class="warn">
@@ -47,10 +47,11 @@
   </div>
 
   <div class="note">
-    本次更新（build 22）<br>
-    · 仅续签过期的 7 天描述文件，功能与 build 21 相同。<br>
-    · iPad 底栏高度收紧、全屏隐藏系统状态栏、播放页顶栏去黑框。<br>
-    · 禁用移动端自动读取剪贴板；包含追更、旧 v1_ 分集找回与清晰度合并等改动。
+    本次更新（build 23）<br>
+    · iPad 底栏高度调整为 48px + 20px 安全区留白，避开系统 Home 指示条与 Dock 手势区；.sidebar 加入触摸守卫白名单。<br>
+    · 推荐流双击只点赞 + 红心弹出动画（不再误暂停）；点全屏续播不再重头开始。<br>
+    · iPhone 竖屏全屏隐藏顶部状态栏，播放页及祖先强制纯黑去除顶部灰边。<br>
+    · 补齐连播诊断日志与未解锁/残缺目录提示。
   </div>
 </main>
 </body>
