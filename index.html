@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>红果短剧 iOS 安装 · build 23</title>
+<title>红果短剧 iOS 安装 · build 25</title>
 <style>
   :root { color-scheme: dark; }
   body { margin: 0; font: 16px/1.6 -apple-system, "PingFang SC", sans-serif;
@@ -27,10 +27,10 @@
 <body>
 <main>
   <h1>红果短剧 · iOS</h1>
-  <div class="sub">版本 1.0.0 (build 23) · 2026-12-23 · iPad/iPhone 交互与全屏修复</div>
+  <div class="sub">版本 1.0.0 (build 25) · 2026-12-25 · 后续剧集连播与推荐流进度条修复</div>
 
   <p>仅限本次签名已登记的设备。其他 iPhone 和 iPad 无法通过此页面安装。已有用户请直接覆盖安装，保留本地记录。</p>
-  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D23">安装到这台设备</a>
+  <a class="btn" href="itms-services://?action=download-manifest&amp;url=https%3A%2F%2Fcetto9923.github.io%2Fhg-ota%2Fmanifest.xml%3Fbuild%3D25">安装到这台设备</a>
   <div class="meta">必须在 Safari 中打开本页</div>
 
   <ol>
@@ -38,7 +38,7 @@
     <li>回到主屏幕，等图标下载完成（约 10 秒）。</li>
     <li>首次打开若提示「未受信任的开发者」，去
         <code>设置 → 通用 → VPN与设备管理 → 开发者 App</code>，点你的 Apple ID 并选「信任」。</li>
-    <li>打开红果，选择之前无法播放的分集即可继续观看。</li>
+    <li>打开红果，推荐流可正常显示进度，后续剧集可正常选集与连播。</li>
   </ol>
 
   <div class="warn">
@@ -47,11 +47,12 @@
   </div>
 
   <div class="note">
-    本次更新（build 23）<br>
-    · iPad 底栏高度调整为 48px + 20px 安全区留白，避开系统 Home 指示条与 Dock 手势区；.sidebar 加入触摸守卫白名单。<br>
-    · 推荐流双击只点赞 + 红心弹出动画（不再误暂停）；点全屏续播不再重头开始。<br>
-    · iPhone 竖屏全屏隐藏顶部状态栏，播放页及祖先强制纯黑去除顶部灰边。<br>
-    · 补齐连播诊断日志与未解锁/残缺目录提示。
+    本次更新（build 25）<br>
+    · 修复第 6 集及以后无法继续播放：对齐官方 74532 V5 取流协议（api5-normal-sinfonlinea、device_level=1、x-tt-dt），video_tab / 子路由空响应不再截断回退。<br>
+    · 修复手动选后续集、预加载命中与自动连播：预取探活 4 秒且仅 404/410 判失效，兼容 v1_ 与数字分集 ID，修正自动切集对象引用比较。<br>
+    · 修复推荐流进度条与时间停在 00:01：长按倍速后的抑制窗口不再吞掉进度条 touchend，进度与时间不再锁在按下点；增加手指抬起后进度同步自愈巡检。<br>
+    · 缓冲条改为半透明浅色、与已播进度品牌色区分，避免整条缓冲被误看成进度条卡满。<br>
+    · 模拟器双端验证：iPhone / iPad 模拟器手动选集、预加载、自然完播连播与进度条回归全过。
   </div>
 </main>
 </body>
